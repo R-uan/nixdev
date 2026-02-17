@@ -1,0 +1,17 @@
+{
+  "language": "CPP",
+  "env": null,
+  "versions": null,
+  "packages": [
+    "ninja",
+    "cmake",
+    "asio",
+    "boost",
+    "spdlog",
+    "nlohmann_json",
+    "pkg-config",
+    "clang-tools",
+    "websocketpp"
+  ]
+}
+

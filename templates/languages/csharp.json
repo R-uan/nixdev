@@ -1,0 +1,23 @@
+{
+  "language": "C#",
+  "env": [
+    "DOTNET_CLI_HOME=\"$PWD/.nix-shell/dotnet\";",
+    "NUGET_PACKAGES=\"$PWD/.nix-shell/nuget\";"
+  ],
+  "shell": [
+    "mkdir -p .nix-shell/{dotnet,nuget}"
+  ],
+  "versions": [
+    "dotnet-sdk_6", 
+    "dotnet-sdk_7", 
+    "dotnet-sdk_8", 
+    "dotnet-sdk_9",
+    "dotnet-sdk_10"
+  ],
+  "packages": [
+    "netcoredbg",
+    "dotnet-ef",
+    "roslyn-ls",
+    "omnisharp-roslyn"
+  ]
+}

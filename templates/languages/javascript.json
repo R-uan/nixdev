@@ -1,0 +1,23 @@
+{
+  "language": "Javascript",
+  "env": [
+   "NPM_CONFIG_CACHE=\".nix-shell/npm\";",
+   "NPM_CONFIG_PREFIX=\".nix-shell/npm-global\";",
+   "PATH=\".nix-shell/npm-global/bin:$PATH\";"
+  ],
+  "shell": [
+    "mkdir -p .nix-shell/{npm,npm-global}"
+  ],
+  "versions": [
+    "bun",
+    "nodejs_20",
+    "nodejs_22",
+    "nodejs_24",
+    "vanillajs"
+  ],
+  "packages": [
+    "scss",
+    "prettier",
+    "typescript-language-server"
+  ]
+}

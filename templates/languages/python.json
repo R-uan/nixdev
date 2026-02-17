@@ -1,0 +1,22 @@
+{
+  "language": "Python",
+  "env": null,
+  "versions": [
+    "python312",
+    "python313",
+    "python314"
+  ],
+  "packages": [
+    "pandas",
+    "requests",
+    "numpy",
+    "django",
+    "pip",
+    "Httpx",
+    "flask",
+    "pytest_8_3",
+    "pytest-mock",
+    "pytest-asyncio",
+    "functions-framework"
+  ]
+}

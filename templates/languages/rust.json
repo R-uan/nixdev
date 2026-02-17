@@ -1,0 +1,18 @@
+{
+  "language": "Rust",
+  "env": [
+    "CARGO_HOME = \"$PWD/.nix-shell/cargo\";",
+    "RUSTUP_HOME = \"$PWD/.nix-shell/rustup\";"
+  ],
+  "shell": [
+    "mkdir -p .nix-shell/{cargo,rustup}"
+  ],
+  "versions": null,
+  "packages": [
+    "rustc",
+    "clippy",
+    "cargo",
+    "rust-analyzer",
+    "rustfmt"
+  ]
+}
